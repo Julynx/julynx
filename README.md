@@ -54,15 +54,16 @@
 
 <p>
   <img
-    src="https://github.com/Julynx/decksmith/blob/main/docs/assets/decksmith.ico"
+    src="https://github.com/Julynx/smoothpdf/blob/main/public/icon.png"
     width="200px"
   />
 </p>
 
-<h3><a href="https://github.com/julynx/decksmith">DeckSmith</a></h3>
+<h3><a href="https://github.com/julynx/smoothpdf">SmoothPDF</a></h3>
 <p>
   <i
-    >A powerful application to dynamically generate decks of cards from a YAML specification and a CSV data file.</i
+    >A modern PDF viewer designed for live preview workflows, with smooth
+    animations instead of flickering.</i
   >
 </p>
 
@@ -84,16 +85,15 @@
 
 <p>
   <img
-    src="https://github.com/Julynx/smoothpdf/blob/main/public/icon.png"
+    src="https://github.com/Julynx/decksmith/blob/main/docs/assets/decksmith.ico"
     width="200px"
   />
 </p>
 
-<h3><a href="https://github.com/julynx/smoothpdf">SmoothPDF</a></h3>
+<h3><a href="https://github.com/julynx/decksmith">DeckSmith</a></h3>
 <p>
   <i
-    >A modern PDF viewer designed for live preview workflows, with smooth
-    animations instead of flickering.</i
+    >A powerful application to dynamically generate decks of cards from a YAML specification and a CSV data file.</i
   >
 </p>
 
