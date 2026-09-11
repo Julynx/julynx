@@ -22,6 +22,22 @@
 
 <p>
   <img
+    src="https://github.com/Julynx/atarashii/blob/main/assets/icons/app-icon.png"
+    width="200px"
+  />
+</p>
+
+<h3><a href="https://github.com/julynx/atarashii">Atarashii</a></h3>
+<p>
+  <i
+    >A live Markdown to PDF editor with support for diagrams, custom CSS, and much more.</i
+  >
+</p>
+
+<hr />
+
+<p>
+  <img
     src="https://github.com/Julynx/markdown-convert-gui/blob/main/build/icon.png"
     width="200px"
   />
