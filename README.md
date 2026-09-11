@@ -78,7 +78,7 @@
 
 <h3><a href="https://github.com/julynx/blockedit">BlockEdit</a></h3>
 <p>
-  <i>A markdown editor with draggable blocks and a beautiful UI.</i>
+  <i>A Markdown editor with draggable blocks and a beautiful UI.</i>
 </p>
 
 <hr />
